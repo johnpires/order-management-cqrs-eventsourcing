@@ -1,0 +1,23 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.vscode/
+*.log
+
+## Environment
+.env
+*.env.local
+
+## Published
+publish/
+artifacts/
+
+## Tests
+TestResults/
+coverage/
+
+## Packages
+packages/
